@@ -1,7 +1,7 @@
 - at first you have to define how your message looks like, therefor create a new message-entry in /conf/messages.xml
      - ! it must have a unique id (and name should also be unique)
      - the `<field>`-entry defines the variables the message contains
-- after creating defining the message build paparazzi again, to take over the changes
+- after defining the message build paparazzi again, to take over the changes
 
 - now that paparazzi know how the message looks like you can adjust you module to send these data
      - in your c-file `#include "subsystems/datalink/telemetry.h"`
