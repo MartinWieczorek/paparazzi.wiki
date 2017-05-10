@@ -14,4 +14,4 @@
 4. now paparazzi knows what files and functions to use, so lets create them
   - create a folder for your module in: /sw/airborne/modules/
      - the foldername has to be the same like the name of the module in the xml-file
-  - inside the folder create and fill the c- and h-files you declared in the xml-flie and everything else you need
+  - inside the folder create and fill the c- and h-files you declared in the xml-file and everything else you need
