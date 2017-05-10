@@ -1,0 +1,12 @@
+- at first you have to define how your message looks like, therefor create a new message-entry in /conf/messages.xml
+     - ! it must have a unique id (and name should also be unique)
+     - the `<field>`-entry defines the variables the message contains
+- after creating defining the message build paparazzi again, to take over the changes
+
+- now that paparazzi know how the message looks like you can adjust you module to send these data
+     - in your c-file `#include "subsystems/datalink/telemetry.h"`
+     - in your initFunction() call `register_periodic_telemetry( , ,send_dataName_telemetry)`
+     - send_dataName_telemetry(struct transport_tx *trans, struct link_device* link) is a function that has to be created
+     - inside this function use the macro: `DOWNLINK_SEND_"messageName"(DefaultChannel,
+    DefaultDevice, "Pointers to the data to transmit")`
+     - the pointer must correspond to the strcture of the message
