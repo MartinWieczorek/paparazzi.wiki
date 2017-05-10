@@ -10,3 +10,8 @@
      - inside this function use the macro: `DOWNLINK_SEND_<MESSAGE_NAME>(DefaultChannel,
     DefaultDevice, "Pointers to the data to transmit")`
      - the pointer must correspond to the strcture of the message
+
+- at last you have to add your message into the telemetry.xml
+     - e.g. in /conf/telemetry/ovgu/free_flight.xml 
+
+TODO: where in the xml-file do i have to insert the message
