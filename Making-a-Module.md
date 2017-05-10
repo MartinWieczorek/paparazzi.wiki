@@ -1,7 +1,7 @@
 1. check if code already compiles, so only you new module could make errors
 2. integrate your new module into the airframe
   - e.g. in /conf/airframes/ovgu/fink3_max.xml
-    - in <modules> load your new module: <load name="newModuleName.xml"/>
+    - in `<modules>` load your new module: `<load name="newModuleName.xml"/>`
 3. to load this module the xml-File has to exist in /conf/modules/
   - so create there a new file: newModuleName.xml
      - tip: use another xml-file as template
