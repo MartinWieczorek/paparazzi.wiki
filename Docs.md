@@ -1,4 +1,4 @@
-- create doc-files with make dox
+- create doc-files with `make dox`
     - doxygen is needed
 
 - in /doc are .dia-file for architecture overview
