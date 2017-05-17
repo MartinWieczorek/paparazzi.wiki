@@ -4,7 +4,7 @@
 - after defining the message build paparazzi again to take over the changes
 
 - now that paparazzi know how the message looks like you can adjust you module to send these data
-     - in your c-file `#include "subsystems/datalink/telemetry.h"`
+     - in your h-file `#include "subsystems/datalink/telemetry.h"`
      - in your initFunction() call `register_periodic_telemetry( DefaultPeriodic, PPRZ_MSG_ID_<MESSAGE_NAME>, send_dataName_telemetry)`
      - send_dataName_telemetry(struct transport_tx *trans, struct link_device* link) is a function that has to be created
      - inside this function use the macro: `DOWNLINK_SEND_<MESSAGE_NAME>(DefaultChannel,
