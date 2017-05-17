@@ -9,7 +9,7 @@
      - send_dataName_telemetry(struct transport_tx *trans, struct link_device* link) is a function that has to be created
      - inside this function use the macro: `DOWNLINK_SEND_<MESSAGE_NAME>(DefaultChannel,
     DefaultDevice, "Pointers to the data to transmit")`
-     - the pointer must correspond to the strcture of the message
+     - the pointer must correspond to the structure of the message
 
 - at last you have to add your message into the telemetry.xml
      - e.g. in /conf/telemetry/ovgu/free_flight.xml 
