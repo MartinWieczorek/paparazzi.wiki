@@ -13,5 +13,6 @@
 
 - at last you have to add your message into the telemetry.xml
      - e.g. in /conf/telemetry/ovgu/free_flight.xml 
+     - in `<process name="Main">` and `<mode name="default" key_press="d">`
+     - insert `<message name="<MESSAGE_NAME>" period="in seconds">`
 
-TODO: where in the xml-file do i have to insert the message
