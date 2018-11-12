@@ -4,7 +4,7 @@ To create a virtual magnetometer there are 2 task to solve:
 
 ### 1. Create a new module:  
 
-How to make a new module is described in another page: (TODO link to page)  
+How to make a new module is described in another page: [[Making a Module|Making a Module]]  
 Beside creating a new module you have to register your module for data from the datalink since the virtual data is sent via IVY. This will happen in the .xml file of your module.
 
   `<datalink message="CAMERA_THETA" fun="getTheta()"/>`
