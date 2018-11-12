@@ -36,3 +36,13 @@ To only use the data from the virtual magnetometer we need to disable the real o
     </target>
 
 In the airframe where you define your target and the board you use, you need to add `<define name="ASPIRIN_2_DISABLE_MAG" value="1" />`. This will disable the real magnetometer of the copter which is directly on the board.
+
+To make use of your virtual magnetometer data you need to tell paparazzi that you want to use magnetometer and maybe also that you don´t want to rely on the heading of the GPS data.
+
+    <module name="ahrs"          type="float_cmpl_quat">
+        <configure name="USE_MAGNETOMETER" value="TRUE"/>
+        <configure name="AHRS_USE_GPS_HEADING" value="FALSE"/>
+        <define name="AHRS_GRAVITY_HEURISTIC_FACTOR" value="0"/>
+    </module>
+
+
