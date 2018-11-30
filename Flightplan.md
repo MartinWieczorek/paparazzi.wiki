@@ -22,5 +22,5 @@ So let's go through the blocks of [[this flightplan| https://github.com/MartinWi
     - Here the copter will start ascending. Since we set the waypoint "HOME" to the current position and and specify "HOME" as waypoint in the stay command, the copter should move only upwards and not to the sides.
     - Another new line of code is the except command. Here we tell the copter that it shall leave this block if a height above 0.5m is measured. If that happens it will change to the "Standby" block.
   - Block "Standby" : 
-    - This is the core block for our project. Here we start our module the the "enableCopterSwarm()" function. And we set the waypoint "SWARM" as the active one. Since this waypoint is always updated in our module the copter will move on its own.
+    - This is the core block for our project. Here we start our module with the "enableCopterSwarm()" function. And we set the waypoint "SWARM" as the active one. Since this waypoint is always updated in our module so that the copter will move on its own.
     - We leave this state if a height lower than 0.1m is measure, because it is highly likely that the battery will be empty when that happens or some other unexpected event made the copter dropping in height. In either case the copter should land itself. 
